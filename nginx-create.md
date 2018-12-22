@@ -45,7 +45,7 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 以上以及运行了一个命名为nginx 的容器,现在可以访问了
 > 假设我的http://117.50.60.123/ 以及解析到我这台linux服务器中,则可以直接访问http://117.50.60.123/ 得到界面如下
 
-![(https://note.youdao.com/yws/api/personal/file/WEB75fca319455efd463344a0c9b17675c0?method=download&shareKey=fedb7bb411c88a3b1c95b138a9dd061f)](https://note.youdao.com/yws/api/personal/file/WEB75fca319455efd463344a0c9b17675c0?method=download&shareKey=fedb7bb411c88a3b1c95b138a9dd061f)
+![Nginx 部署成功](https://note.youdao.com/yws/api/personal/file/WEB75fca319455efd463344a0c9b17675c0?method=download&shareKey=fedb7bb411c88a3b1c95b138a9dd061f&ynotemdtimestamp=1545451593931)
 
 好了现在nginx 已经部署完成
 
