@@ -7,9 +7,9 @@
 
 > 第一步先拉取Nginx最新版本镜像
 > 使用docker pull xxx 指令
-```
+``
 docker pull nginx:latest
-```
+``
 或者
 
 ```
